@@ -1,0 +1,13 @@
+{
+  "name": "microshop",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=apps/auth-service && npm run build --workspace=apps/product-service && npm run build --workspace=apps/cart-service && npm run build --workspace=apps/shell",
+    "preview": "npm run preview --workspace=apps/auth-service & npm run preview --workspace=apps/product-service & npm run preview --workspace=apps/cart-service & npm run preview --workspace=apps/shell",
+    "dev": "npm run build --workspace=apps/auth-service && npm run build --workspace=apps/product-service && npm run build --workspace=apps/cart-service && npm run build --workspace=apps/shell && npm run preview"
+  }
+}

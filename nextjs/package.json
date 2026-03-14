@@ -1,0 +1,21 @@
+{
+  "name": "@microshop/nextjs-root",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --if-present",
+    "dev:shell": "npm run dev -w apps/shell",
+    "dev:auth": "npm run dev -w apps/auth-service",
+    "dev:product": "npm run dev -w apps/product-service",
+    "dev:cart": "npm run dev -w apps/cart-service",
+    "build": "npm run build --workspaces --if-present",
+    "start": "npm run start --workspaces --if-present"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "webpack": "^5.105.4"
+  }
+}

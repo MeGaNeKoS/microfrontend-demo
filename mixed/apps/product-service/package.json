@@ -1,0 +1,21 @@
+{
+  "name": "product-service",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 7002",
+    "build": "vite build",
+    "preview": "vite preview --port 7002"
+  },
+  "dependencies": {
+    "svelte": "^5.33.0",
+    "shared": "*"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^5.1.1",
+    "vite": "^6.3.5",
+    "typescript": "^5.8.3",
+    "@tailwindcss/vite": "^4.1.8",
+    "tailwindcss": "^4.1.8"
+  }
+}

@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@source "../../../apps/auth-service/src/lib/components/**/*.svelte";
+@source "../../../apps/product-service/src/lib/components/**/*.svelte";
+@source "../../../apps/cart-service/src/lib/components/**/*.svelte";

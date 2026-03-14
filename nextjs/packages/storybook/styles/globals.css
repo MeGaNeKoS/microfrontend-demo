@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Scan all service components for Tailwind classes */
+@source "../../../apps/auth-service/components/**/*.tsx";
+@source "../../../apps/product-service/components/**/*.tsx";
+@source "../../../apps/cart-service/components/**/*.tsx";

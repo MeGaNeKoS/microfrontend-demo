@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Scan remote service components so their Tailwind classes are included */
+@source "../../auth-service/src/**/*.{svelte,ts}";
+@source "../../product-service/src/**/*.{svelte,ts}";
+@source "../../cart-service/src/**/*.{svelte,ts}";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f0f2f5;
+    color: #1a1a2e;
+  }
+}
+
+@layer components {
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.625rem 1.25rem;
+    color: #475569;
+    text-decoration: none;
+    font-size: 0.9375rem;
+    cursor: pointer;
+    border-left: 3px solid transparent;
+    transition: all 0.15s;
+    background: none;
+    border-top: none;
+    border-right: none;
+    border-bottom: none;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+  }
+
+  .nav-item:hover {
+    background: #f8fafc;
+    color: #1a1a2e;
+  }
+
+  .nav-item.active {
+    background: #fef2f2;
+    color: #e94560;
+    border-left-color: #e94560;
+    font-weight: 500;
+  }
+}
+
+@layer utilities {
+  @keyframes spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}

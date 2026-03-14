@@ -1,0 +1,12 @@
+{
+  "name": "microfrontend-demo",
+  "private": true,
+  "description": "Microfrontend e-commerce demo: 5 implementations to understand how MFE works across different frameworks",
+  "scripts": {
+    "nextjs": "cd nextjs && npm run dev",
+    "vite": "cd vite && npm run dev",
+    "svelte": "cd svelte && npm run dev",
+    "angular": "cd angular && npm run dev",
+    "mixed": "cd mixed && npm run dev"
+  }
+}

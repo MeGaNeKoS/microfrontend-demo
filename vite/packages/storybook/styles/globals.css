@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+@source "../../../apps/auth-service/src/components/**/*.ts";
+@source "../../../apps/product-service/src/components/**/*.ts";
+@source "../../../apps/cart-service/src/components/**/*.ts";

@@ -1,0 +1,10 @@
+declare module "authService/LoginForm";
+declare module "authService/UserMenu";
+declare module "authService/manifest";
+declare module "productService/ProductCatalog";
+declare module "productService/ProductDetail";
+declare module "productService/manifest";
+declare module "cartService/CartPage";
+declare module "cartService/MiniCart";
+declare module "cartService/CheckoutPage";
+declare module "cartService/manifest";

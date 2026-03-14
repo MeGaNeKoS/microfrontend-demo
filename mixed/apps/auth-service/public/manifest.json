@@ -1,0 +1,11 @@
+{
+  "name": "auth-service",
+  "url": "http://127.0.0.1:7001",
+  "routes": [],
+  "headerWidgets": [
+    {
+      "name": "user-menu",
+      "mountKey": "auth-service/UserMenu"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Scan remote service components so their Tailwind classes are included */
+@source "../../auth-service/components/**/*.tsx";
+@source "../../product-service/components/**/*.tsx";
+@source "../../cart-service/components/**/*.tsx";
+@source "../../auth-service/pages/**/*.tsx";
+@source "../../product-service/pages/**/*.tsx";
+@source "../../cart-service/pages/**/*.tsx";

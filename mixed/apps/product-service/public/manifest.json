@@ -1,0 +1,13 @@
+{
+  "name": "product-service",
+  "url": "http://127.0.0.1:7002",
+  "routes": [
+    {
+      "path": "/products",
+      "label": "Products",
+      "icon": "\uD83D\uDCE6",
+      "mountKey": "product-service/ProductCatalog"
+    }
+  ],
+  "headerWidgets": []
+}

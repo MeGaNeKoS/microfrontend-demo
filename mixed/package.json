@@ -1,0 +1,20 @@
+{
+  "name": "microshop-mixed",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm:dev:shell\" \"npm:dev:auth\" \"npm:dev:products\" \"npm:dev:cart\"",
+    "dev:shell": "npm run dev -w apps/shell",
+    "dev:auth": "npm run dev -w apps/auth-service",
+    "dev:products": "npm run dev -w apps/product-service",
+    "dev:cart": "npm run dev -w apps/cart-service",
+    "build": "npm run build --workspaces --if-present",
+    "preview": "concurrently \"npm run preview -w apps/shell\" \"npm run preview -w apps/auth-service\" \"npm run preview -w apps/product-service\" \"npm run preview -w apps/cart-service\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
